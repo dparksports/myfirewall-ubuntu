@@ -154,8 +154,6 @@ myfirewall-ubuntu/
 
 ---
 
-## 📜 License & Craftsmanship
-
-* **License:** Apache License 2.0.
-* **Repository:** [https://github.com/dparksports/myfirewall-ubuntu](https://github.com/dparksports/myfirewall-ubuntu)
-* **Craftsmanship:** *Made with ❤️ in California.*
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
